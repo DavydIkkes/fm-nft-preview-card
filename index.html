@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/index.css" />
+
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./images/favicon-32x32.png"
+        />
+
+        <title>Frontend Mentor | NFT preview card component</title>
+    </head>
+    <body>
+        <main role="main" class="card">
+            <section class="card__view">
+                <img
+                    src="images/image-equilibrium.jpg"
+                    alt="A glowing, translucent geometric shape with pink and cyan highlights against a dark blue background."
+                    class="card__image"
+                />
+                <div class="card__overlay">
+                    <img
+                        src="./images/icon-view.svg"
+                        alt=""
+                    />
+                </div>
+            </section>
+
+            <section class="card__details">
+                <h1 class="card__title">
+                    <a href="#">Equilibrium #3429 </a>
+                </h1>
+                <p class="card__description">
+                    Our Equilibrium collection promotes balance and calm.
+                </p>
+                <div class="card__info">
+                    <div class="card__info-item card__price">
+                        <img src="images/icon-ethereum.svg" alt="" />
+                        <p>0.041 ETH</p>
+                    </div>
+                    <div class="card__info-item card__time">
+                        <img src="images/icon-clock.svg" alt="" />
+                        <p>3 days left</p>
+                    </div>
+                </div>
+                <hr class="card__delimiter" />
+                <div class="card__authorship">
+                    <img
+                        class="card__avatar"
+                        src="images/image-avatar.png"
+                        alt=""
+                    />
+                    <p>
+                        Creation of
+                        <a href="#" class="card__author">Jules Wyvern</a>
+                    </p>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
