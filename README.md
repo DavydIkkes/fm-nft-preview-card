@@ -46,7 +46,7 @@ Hover result view:
 
 ### What I learned
 
-Я покращив свої вміння у використанні `BEM` та `SCSS` для стоврення layout, розібрався з тим як правильно робити `:hover` ефекти для всього елемента одночасно. Переписував `SCSS` для максимально загального результату з перевикористанням різних селекторів.
+I improved my skills in using BEM and SCSS for layout creation and learned how to properly implement `:hover` effects that apply to an entire element at once. I refactored the SCSS to ensure maximum reusability and a more generalized approach across various selectors.
 
 Overlay layout:
 ```html
